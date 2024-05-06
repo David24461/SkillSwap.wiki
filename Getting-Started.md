@@ -1,0 +1,2 @@
+When you have the project downloaded on your computer, open the terminal to the project folder directory and type "npm i" to get all the necessary packages.
+Once that is done, type "node app.js" to run the project. 
